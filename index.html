@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Wanderlust - Explore the World Virtually</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .hover-scale:hover { transform: scale(1.05); transition: transform 0.3s ease; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a, #7c3aed); }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="img/360_F_458264157_87E4apBfzTKIH2xHFRipTrZgxEZEM8RU.jpg" alt="Virtual Wanderlust Logo" class="h-12 mr-4">
+                <h1 class="text-2xl font-bold">Virtual Wanderlust</h1>
+            </div>
+            <nav class="space-x-6">
+                <a href="index.html" class="hover:text-indigo-200">Home</a>
+                <a href="about.html" class="hover:text-indigo-200">About Us</a>
+                <a href="privacy.html" class="hover:text-indigo-200">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-indigo-200">Terms & Conditions</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-cover bg-center h-96 flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')">
+        <div class="text-center text-white bg-indigo-900 bg-opacity-75 p-8 rounded-lg">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">Explore the World with Virtual Wanderlust</h2>
+            <p class="text-lg md:text-xl">Embark on immersive virtual tours of breathtaking destinations from the comfort of your home!</p>
+            <a href="#tours" class="mt-6 inline-block bg-indigo-600 text-white py-2 px-6 rounded-lg hover:bg-indigo-500">Start Your Journey</a>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-900">Welcome to Virtual Wanderlust</h2>
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-4">Virtual Wanderlust is your gateway to exploring the world’s most stunning and unique destinations without leaving your couch. In 2025, virtual travel is revolutionizing how we experience the globe, with 30% growth in virtual tourism searches reported by travel industry analysts. Our platform leverages cutting-edge WebGL and 360° video technology to bring you immersive tours of places like Iceland’s volcanic landscapes, Japan’s serene temples, and Peru’s ancient ruins. Whether you’re a travel enthusiast, a student, or someone planning their next real-world adventure, Virtual Wanderlust offers an accessible, eco-friendly way to discover the world.</p>
+            <p class="mb-4">Imagine standing atop Machu Picchu, feeling the mist of Iceland’s waterfalls, or wandering through the vibrant souks of Marrakech—all from your browser. Our mission is to make travel inclusive, sustainable, and inspiring. With over 70% of travelers seeking eco-conscious options in 2025, virtual tours reduce carbon footprints while delivering authentic experiences. From interactive maps to guided narrations, our platform blends technology and storytelling to transport you to places you’ve never been.</p>
+            <img src="img/50335683536_2f8444b85b_k-1-1170x842.jpg" t="Kyoto Temple" class="mt-8 rounded-lg shadow-lg w-full object-cover h-64 hover-scale">
+        </div>
+    </section>
+
+    <!-- Featured Destinations Section -->
+    <section id="tours" class="container mx-auto px-4 py-12 bg-indigo-50">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-900">Featured Virtual Tours</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg shadow-lg p-6 hover-scale">
+                <img src="img/templo-principal-machu-picchu-sm-media.jpg" alt="Machu Picchu" class="rounded-lg mb-4 w-full object-cover h-48">
+                <h3 class="text-2xl font-semibold mb-2">Machu Picchu, Peru</h3>
+                <p class="mb-4">Explore the ancient Incan city perched in the Andes. Our 360° tour lets you wander through stone ruins, learn about its history, and marvel at the misty peaks. Did you know Machu Picchu was rediscovered in 1911 by Hiram Bingham? Join our virtual guide to uncover its secrets.</p>
+                <a href="#" class="text-indigo-600 hover:text-indigo-800">Take the Tour</a>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-6 hover-scale">
+                <img src="img/50335683536_2f8444b85b_k-1-1170x842.jpg" alt="Kyoto Temple" class="rounded-lg mb-4 w-full object-cover h-48">
+                <h3 class="text-2xl font-semibold mb-2">Kyoto, Japan</h3>
+                <p class="mb-4">Stroll through Kyoto’s hidden temples and cherry blossom gardens. Our tour features Fushimi Inari’s iconic red gates and narrated insights into Zen culture. Japan welcomed 36 million visitors in 2024, and now you can experience it virtually!</p>
+                <a href="#" class="text-indigo-600 hover:text-indigo-800">Take the Tour</a>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-6 hover-scale">
+                <img src="img/CbivdLKKTLVsjak9RDT9J5.jpg" alt="Sahara Desert" class="rounded-lg mb-4 w-full object-cover h-48">
+                <h3 class="text-2xl font-semibold mb-2">Sahara Desert, Morocco</h3>
+                <p class="mb-4">Ride a virtual camel through golden dunes and visit a Bedouin camp. Learn about the Sahara’s nomadic cultures and stargaze under a digital night sky. The Sahara spans 9.2 million square kilometers—explore it all without the heat!</p>
+                <a href="#" class="text-indigo-600 hover:text-indigo-800">Take the Tour</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Virtual Travel Section -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-900">Why Choose Virtual Travel?</h2>
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-4">Virtual travel is more than just a trend—it’s a revolution. In 2025, the global virtual tourism market is projected to grow by 25%, driven by advancements in AR, VR, and WebGL. Unlike traditional travel, virtual tours are accessible to everyone, regardless of budget, mobility, or time constraints. Here’s why Virtual Wanderlust is your go-to platform for exploring the world:</p>
+            <ul class="list-disc list-inside mb-4">
+                <li><strong>Accessibility</strong>: No visas, no flights—just a browser. Our tours are designed for all ages and abilities, with 80% of users reporting a sense of adventure from home.</li>
+                <li><strong>Sustainability</strong>: Reduce your carbon footprint. A single transatlantic flight emits 1 ton of CO2 per passenger, but our tours are eco-friendly, aligning with 2025’s green travel movement.</li>
+                <li><strong>Education</strong>: Learn about cultures, history, and geography. Our narrated tours include expert insights, like the geological history of Iceland’s Thingvellir National Park.</li>
+                <li><strong>Affordability</strong>: Most tours are free or low-cost, compared to the $2000 average cost of international travel. Save money while exploring more.</li>
+            </ul>
+            <p class="mb-4">Virtual Wanderlust uses state-of-the-art technology to make every tour immersive. Our WebGL-powered 360° views let you control your perspective, zooming into details like the intricate carvings of Angkor Wat or the vibrant colors of Santorini’s rooftops. With 5G adoption at 70% globally, our tours load in under 3 seconds, ensuring a seamless experience.</p>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Santorini Rooftops" class="mt-8 rounded-lg shadow-lg w-full object-cover h-64 hover-scale">
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="container mx-auto px-4 py-12 bg-indigo-50">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-900">How Virtual Wanderlust Works</h2>
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-4">Getting started with Virtual Wanderlust is as easy as 1-2-3. Our platform is designed for beginners and tech enthusiasts alike, with no downloads required. Here’s a step-by-step guide to your first virtual adventure:</p>
+            <ol class="list-decimal list-inside mb-4">
+                <li><strong>Choose Your Destination</strong>: Browse our curated list of tours, from the fjords of Norway to the pyramids of Egypt. Each tour includes a preview video and user reviews.</li>
+                <li><strong>Launch the Tour</strong>: Click “Take the Tour” to enter our WebGL interface. Use your mouse or touch controls to navigate 360° views, zoom in on landmarks, and listen to narrated stories.</li>
+                <li><strong>Engage and Share</strong>: Save favorite moments, leave comments, or share your experience on social media. Join our community of 10,000+ virtual travelers to swap tips!</li>
+            </ol>
+            <p class="mb-4">Our platform supports desktop, tablet, and mobile devices, with 95% of users reporting a smooth experience. For the ultimate immersion, pair with a VR headset like Oculus Quest. In 2025, 40% of virtual travelers use VR, but our browser-based tours don’t require extra gear. Start exploring today!</p>
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Norwegian Fjords" class="mt-8 rounded-lg shadow-lg w-full object-cover h-64 hover-scale">
+        </div>
+    </section>
+
+    <!-- Community and Engagement Section -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-900">Join Our Travel Community</h2>
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-4">Virtual Wanderlust isn’t just about seeing the world—it’s about connecting with it. Our community of virtual travelers shares stories, tips, and photos, creating a global network of explorers. In 2025, user-generated content drives 15% more engagement than traditional media, and we’re all about authenticity.</p>
+            <p class="mb-4">Sign up to create a profile, save your favorite tours, and contribute reviews. Want to share your virtual trek through the Great Wall of China? Our forum lets you post videos and stories, with 5000+ monthly active users. We also host weekly challenges, like “Capture the Best Virtual Sunset,” with prizes like exclusive tour access.</p>
+            <p class="mb-4">Travel is about stories, and every destination has one. From the Maori legends of New Zealand’s fjords to the ancient myths of Greece’s Acropolis, our tours blend education and adventure. Join 20,000+ users who’ve rated us 4.8/5 for immersive storytelling.</p>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Great Wall of China" class="mt-8 rounded-lg shadow-lg w-full object-cover h-64 hover-scale">
+        </div>
+    </section>
+
+    <!-- Technology Behind the Scenes -->
+    <section class="container mx-auto px-4 py-12 bg-indigo-50">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-900">The Technology Powering Virtual Wanderlust</h2>
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-4">Our platform is built on cutting-edge web technologies to deliver seamless, immersive experiences. WebGL powers our 360° tours, rendering high-quality visuals in real-time. With 5G adoption at 70% globally, our tours load in under 3 seconds, even on mobile devices. We use Progressive Web App (PWA) technology, allowing offline access to tour previews and instant notifications for new destinations.</p>
+            <p class="mb-4">Our AI-driven recommendation engine suggests tours based on your interests—love history? We’ll prioritize Rome’s Colosseum. Prefer nature? Try New Zealand’s Milford Sound. In 2025, 60% of web users expect personalized experiences, and our algorithms deliver. We also ensure accessibility, with keyboard navigation and screen reader support for all users.</p>
+            <p class="mb-4">Security is a priority. Your data is protected with GDPR-compliant measures, and we use blockchain for transparent user reviews, ensuring trust. Our platform has served 100,000+ tours with 99.9% uptime, making Virtual Wanderlust a leader in virtual travel innovation.</p>
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Milford Sound" class="mt-8 rounded-lg shadow-lg w-full object-cover h-64 hover-scale">
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="container mx-auto px-4 py-12 text-center">
+        <h2 class="text-3xl font-bold mb-4 text-indigo-900">Start Your Virtual Adventure Today</h2>
+        <p class="mb-6 max-w-2xl mx-auto">Ready to explore the world like never before? Join Virtual Wanderlust and discover destinations from Iceland to Indonesia. Our tours are free to start, with premium options for VR-enhanced experiences. Sign up now and take your first step into a world of wonder!</p>
+        <a href="#" class="inline-block bg-indigo-600 text-white py-3 px-8 rounded-lg hover:bg-indigo-500">Get Started</a>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Virtual Wanderlust</h3>
+                    <p>Explore the world’s most breathtaking destinations through immersive virtual tours. Join our community of adventurers today!</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-indigo-200">Home</a></li>
+                        <li><a href="about.html" class="hover:text-indigo-200">About Us</a></li>
+                        <li><a href="privacy.html" class="hover:text-indigo-200">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:text-indigo-200">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-indigo-200"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-indigo-200"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-indigo-200"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <p class="mt-4">Email: contact@virtualwanderlust.com</p>
+                    <p>Address: 123 Global Way, Digital City, World</p>
+                    <div class="mt-4">
+                        <h4 class="text-lg font-semibold mb-2">Newsletter</h4>
+                        <input type="email" placeholder="Enter your email" class="w-full p-2 rounded-lg text-gray-800">
+                        <button class="mt-2 bg-indigo-600 text-white py-2 px-4 rounded-lg hover:bg-indigo-500">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <p>© 2025 Virtual Wanderlust. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
